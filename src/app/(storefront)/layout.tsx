@@ -1,0 +1,33 @@
+import SiteHeader from "./site-header";
+
+export const dynamic = "force-dynamic";
+
+export default function StorefrontLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <div>
+      <SiteHeader />
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10">{children}</main>
+      <footer className="border-t border-border/70 mt-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 sm:grid-cols-3 text-sm">
+          <div>
+            <div className="font-semibold text-primary mb-2">مزون</div>
+            <p className="text-muted-foreground leading-7">پوشاک اسلامی با دوخت ایرانی، پرداخت امن زرین‌پال و پیگیری سفارش.</p>
+          </div>
+          <div className="flex flex-col gap-2">
+            <span className="font-medium">فروشگاه</span>
+            <a href="/products?category=manteau" className="text-muted-foreground hover:text-foreground">مانتو</a>
+            <a href="/products?category=abaya" className="text-muted-foreground hover:text-foreground">عبا</a>
+            <a href="/products?category=scarf" className="text-muted-foreground hover:text-foreground">روسری</a>
+            <a href="/products?category=chador" className="text-muted-foreground hover:text-foreground">چادر</a>
+          </div>
+          <div className="flex flex-col gap-2">
+            <span className="font-medium">حساب</span>
+            <a href="/orders" className="text-muted-foreground hover:text-foreground">سفارش‌های من</a>
+            <a href="/wishlist" className="text-muted-foreground hover:text-foreground">علاقه‌مندی‌ها</a>
+            <a href="/cart" className="text-muted-foreground hover:text-foreground">سبد خرید</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
