@@ -5,3 +5,7 @@ node_modules
 !.env.example
 .vercel
 *.log
+# Environment files
+.env
+.env.*
+!.env.example
